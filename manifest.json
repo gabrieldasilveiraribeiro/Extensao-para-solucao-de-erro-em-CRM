@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "CRM Quick Product Lookup",
+  "version": "1.0.1",
+  "description": "Intercepta atalhos de produto no chat do CRM e preenche automaticamente com dados da planilha.",
+  "permissions": [],
+  "host_permissions": [
+    "https://crm7.mercadophone.tech/*",
+    "https://script.google.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://crm7.mercadophone.tech/*"],
+      "js": ["content.js"],
+      "css": ["overlay.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "CRM Product Lookup"
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}

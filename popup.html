@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRM Product Lookup</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      width: 300px;
+      background: #0f0f1a;
+      color: #e0e0ff;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      padding: 20px;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #2a2a4a;
+    }
+
+    .logo {
+      width: 36px;
+      height: 36px;
+      background: linear-gradient(135deg, #6c63ff, #3ecfcf);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+
+    .header-text h1 {
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .header-text p {
+      font-size: 11px;
+      color: #8888bb;
+      margin-top: 1px;
+    }
+
+    .status {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #1a1a2e;
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 16px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background: #2ecc71;
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    .status p {
+      font-size: 12px;
+      color: #b7f5c8;
+    }
+
+    .how-to {
+      background: #1a1a2e;
+      border-radius: 8px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+
+    .how-to h2 {
+      font-size: 11px;
+      font-weight: 700;
+      color: #8888bb;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+
+    .step {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .step-num {
+      width: 20px;
+      height: 20px;
+      background: #6c63ff;
+      border-radius: 50%;
+      font-size: 11px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: #fff;
+    }
+
+    .step p {
+      font-size: 12px;
+      color: #c0c0e0;
+      line-height: 1.5;
+    }
+
+    .step code {
+      background: #2a2a4a;
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-family: 'Courier New', monospace;
+      color: #3ecfcf;
+      font-size: 11px;
+    }
+
+    .footer {
+      font-size: 10px;
+      color: #555580;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo">⚡</div>
+    <div class="header-text">
+      <h1>CRM Product Lookup</h1>
+      <p>Busca automática de produtos</p>
+    </div>
+  </div>
+
+  <div class="status">
+    <div class="status-dot"></div>
+    <p>Extensão ativa no CRM</p>
+  </div>
+
+  <div class="how-to">
+    <h2>Como usar</h2>
+    <div class="step">
+      <div class="step-num">1</div>
+      <p>Abra uma conversa no CRM</p>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <p>Digite o atalho no chat:<br><code>//TEC1098</code></p>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <p>Pressione <code>Enter</code> ou <code>Tab</code></p>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <p>A mensagem com nome e preço será preenchida automaticamente ✓</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    Funciona com qualquer código de produto cadastrado na planilha
+  </div>
+</body>
+</html>

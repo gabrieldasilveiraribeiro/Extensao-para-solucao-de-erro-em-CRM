@@ -1,0 +1,58 @@
+/* ============================================================
+   CRM Quick Product Lookup — overlay.css
+   Toast de feedback para o operador
+   ============================================================ */
+
+.crm-toast {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  border-radius: 10px;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+  max-width: 340px;
+  line-height: 1.4;
+}
+
+.crm-toast--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.crm-toast--info {
+  background: #1a1a2e;
+  color: #e0e0ff;
+  border-left: 4px solid #6c63ff;
+}
+
+.crm-toast--success {
+  background: #0d2818;
+  color: #b7f5c8;
+  border-left: 4px solid #2ecc71;
+}
+
+.crm-toast--error {
+  background: #2d0a0a;
+  color: #ffc8c8;
+  border-left: 4px solid #e74c3c;
+}
+
+.crm-toast__icon {
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.crm-toast__text {
+  flex: 1;
+}
